@@ -1,17 +1,1 @@
-Welcome to the Alhala wiki.
-
-**Known Bugs**
-
-> there are no bugs at the moment
-
-**Resolved Bugs**
-
-> there are no resolved bugs at the moment
-
-**Recent Changes**
-
-> had began adding entity and block related files
-
-**Other pages**
-
-> there are no other pages at the moment
+im not making a wiki for this cause it formats weird, you can find any info that should be here in here: https://drive.google.com/drive/folders/1CWQd_N3CU4tGvfNY3wJVMlIvqnjU5wkX?usp=sharing
